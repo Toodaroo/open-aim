@@ -1,0 +1,76 @@
+{
+ "id": "l2-reaver-knife-melee",
+ "version": 1,
+ "weapon": "melee",
+ "name": "Reaver Knife",
+ "swatch": "#8a8f9c",
+ "author": "Toodaroo",
+ "level": 2,
+ "modelLevel": 2,
+ "files": {
+  "audio/attack1.wav": {
+   "bytes": 116840,
+   "sha256": "8f162a0264fdda25c1feb0bee869f86cae3ea6be9b6cc246aeeee58d192fea8a"
+  },
+  "audio/attack2.wav": {
+   "bytes": 111272,
+   "sha256": "0854a450eed6b0bcb0290f681ac563547fbd27f2cf1285573b40e1bc20fbb0e4"
+  },
+  "audio/attack3.wav": {
+   "bytes": 109684,
+   "sha256": "f96bfc76204b6c19531c2361a816248329851362326070a338ed3df5491051de"
+  },
+  "audio/attack4.wav": {
+   "bytes": 116840,
+   "sha256": "8f162a0264fdda25c1feb0bee869f86cae3ea6be9b6cc246aeeee58d192fea8a"
+  },
+  "audio/attack5.wav": {
+   "bytes": 116840,
+   "sha256": "8f162a0264fdda25c1feb0bee869f86cae3ea6be9b6cc246aeeee58d192fea8a"
+  },
+  "audio/attack6.wav": {
+   "bytes": 111272,
+   "sha256": "0854a450eed6b0bcb0290f681ac563547fbd27f2cf1285573b40e1bc20fbb0e4"
+  },
+  "audio/attack7.wav": {
+   "bytes": 109684,
+   "sha256": "f96bfc76204b6c19531c2361a816248329851362326070a338ed3df5491051de"
+  },
+  "audio/equip.wav": {
+   "bytes": 155496,
+   "sha256": "29a7f7c3e69531794d2a216764812efb7026e06992c76c06089868c4e14160b5"
+  },
+  "audio/fire.wav": {
+   "bytes": 116840,
+   "sha256": "8f162a0264fdda25c1feb0bee869f86cae3ea6be9b6cc246aeeee58d192fea8a"
+  },
+  "audio/heavy.wav": {
+   "bytes": 126440,
+   "sha256": "fe57c2f22b36e5242f6730dbeaa0ff6ac41ac26bdcbff0785223423b7076ffef"
+  },
+  "audio/inspect.wav": {
+   "bytes": 732640,
+   "sha256": "af7217fb6eb0bfbef4e7d92e40af5894f56251b06561b5ddebd8f1f970db5d30"
+  },
+  "effects/controller.json": {
+   "bytes": 82,
+   "sha256": "36e10e5f812df2d0479b5affe8fac9d93e40df99809a2b9408223b08f8dac8f0"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 16975,
+   "sha256": "9975af1edab4383b9a432075a56ad2b7d42d4a8dab92757552789da075025727"
+  },
+  "effects/vertex.hlsl": {
+   "bytes": 3064,
+   "sha256": "c94959c3298bcb68abc4d56dbfdb72f1b13084d8168cf5008a0311b7e54f70f4"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 296002,
+   "sha256": "28829c7f8da5bdff0dc028f0bbfd03a26194c7f6c08d0f13a718157d1b6848e6"
+  },
+  "viewmodel/l2-reaver-knife-melee.pack": {
+   "bytes": 5831506,
+   "sha256": "e09e6518ea96e1286c1a2490ffb4af63f887a810cd45c91fa1640be5cb57630f"
+  }
+ }
+}

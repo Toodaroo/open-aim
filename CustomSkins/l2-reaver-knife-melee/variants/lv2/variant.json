@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "name": "Level II",
+ "swatch": "#5a2fd0",
+ "files": {
+  "audio/attack1.wav": {
+   "bytes": 140416,
+   "sha256": "cb338194c7524698432f46e989b11d4760b39ec06dd451e93ff22083f7f03c17"
+  },
+  "audio/attack2.wav": {
+   "bytes": 143592,
+   "sha256": "3bfcae4516ae02ab882a60d9af5585429f66dcd39ce4e067ef71e2d07aabbdac"
+  },
+  "audio/attack3.wav": {
+   "bytes": 140072,
+   "sha256": "7bcad9dd2b935c8f784fc3fbe2a5595ef16d4ced95cb3f2a2f3aeff5932db61b"
+  },
+  "audio/attack4.wav": {
+   "bytes": 140416,
+   "sha256": "cb338194c7524698432f46e989b11d4760b39ec06dd451e93ff22083f7f03c17"
+  },
+  "audio/attack5.wav": {
+   "bytes": 140416,
+   "sha256": "cb338194c7524698432f46e989b11d4760b39ec06dd451e93ff22083f7f03c17"
+  },
+  "audio/attack6.wav": {
+   "bytes": 143592,
+   "sha256": "3bfcae4516ae02ab882a60d9af5585429f66dcd39ce4e067ef71e2d07aabbdac"
+  },
+  "audio/attack7.wav": {
+   "bytes": 140072,
+   "sha256": "7bcad9dd2b935c8f784fc3fbe2a5595ef16d4ced95cb3f2a2f3aeff5932db61b"
+  },
+  "audio/equip.wav": {
+   "bytes": 155544,
+   "sha256": "f9cbf806a814a9a29f84c55dab9eb10adbce4fcfd561371271b62fd32f7c40fc"
+  },
+  "audio/fire.wav": {
+   "bytes": 140416,
+   "sha256": "cb338194c7524698432f46e989b11d4760b39ec06dd451e93ff22083f7f03c17"
+  },
+  "audio/heavy.wav": {
+   "bytes": 184192,
+   "sha256": "e7848d9ce790b7e13ae10bf3a40f7ad66ddb79126e30e92ad6fc4713fb33651a"
+  },
+  "audio/inspect.wav": {
+   "bytes": 889320,
+   "sha256": "53dd389557e4e5a66379a3636e592947202a4f466464a1aa2c8ea9e1341d8179"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 43072,
+   "sha256": "bfd2e9fd7958ae6b191ff0e006251654718f0b14522401bcb4de7a2dbfea702c"
+  },
+  "effects/vertex.hlsl": {
+   "bytes": 9174,
+   "sha256": "faf4fb2098b54340d8822b7a11da2c4ef7cf27c3f50d807be4cf240df35224dd"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 351926,
+   "sha256": "5d9bf44c6b513a6494e9e3b23454c85a42409f88819299d3c6e8bd0abbde4a35"
+  },
+  "viewmodel/override.pack": {
+   "bytes": 1289464,
+   "sha256": "52a3d0a9935c1037b9c554b755886d963bd4805dd7abb5b89b91c88bc82f8cec"
+  }
+ }
+}
