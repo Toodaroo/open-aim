@@ -1,0 +1,75 @@
+{
+ "id": "l1-gaia-karambit-melee",
+ "version": 1,
+ "weapon": "melee",
+ "name": "Gaia Karambit",
+ "swatch": "#d9dbe6",
+ "level": 1,
+ "modelLevel": 1,
+ "files": {
+  "audio/attack1.wav": {
+   "bytes": 336044,
+   "sha256": "d20e17d8d95fdc2ae68f78a3afa3af007e18ef9117f9dd1af81dd17a906a0123"
+  },
+  "audio/attack2.wav": {
+   "bytes": 307244,
+   "sha256": "f12886317f293a6c1fc963e366b9e8d8a716888fb95b61e1b74403e0cc21d875"
+  },
+  "audio/attack3.wav": {
+   "bytes": 307244,
+   "sha256": "0f017000e6ad4753c5e784485e4e115b5dc4385ce51cc7d0350c4685e979a28c"
+  },
+  "audio/attack4.wav": {
+   "bytes": 336044,
+   "sha256": "d41f03ee7eb036102b3391903d8613dc75a30b65485d567207a519ec547b6a72"
+  },
+  "audio/attack5.wav": {
+   "bytes": 336044,
+   "sha256": "d20e17d8d95fdc2ae68f78a3afa3af007e18ef9117f9dd1af81dd17a906a0123"
+  },
+  "audio/attack6.wav": {
+   "bytes": 307244,
+   "sha256": "f12886317f293a6c1fc963e366b9e8d8a716888fb95b61e1b74403e0cc21d875"
+  },
+  "audio/attack7.wav": {
+   "bytes": 307244,
+   "sha256": "0f017000e6ad4753c5e784485e4e115b5dc4385ce51cc7d0350c4685e979a28c"
+  },
+  "audio/equip.wav": {
+   "bytes": 364844,
+   "sha256": "f54994cdce55d693aa042a94f832edabb6c9207353714737a17b309ec468dbde"
+  },
+  "audio/fire.wav": {
+   "bytes": 336044,
+   "sha256": "d20e17d8d95fdc2ae68f78a3afa3af007e18ef9117f9dd1af81dd17a906a0123"
+  },
+  "audio/heavy.wav": {
+   "bytes": 336044,
+   "sha256": "52aeb442d699c4f6a5499a53afc9574093c58cb1cec07e3c8b110eec9f0a3d93"
+  },
+  "audio/inspect.wav": {
+   "bytes": 672044,
+   "sha256": "7b8c0fabdc34d5a5091247cd2dfe2c112040d3dbdfb49e26ea1cb4107a4c4cf0"
+  },
+  "effects/controller.json": {
+   "bytes": 92,
+   "sha256": "d6afbc916ddad3dd4c3378ec05fc8b4333ee22c7e3bf668e1ae94ffbc5e88b65"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 4370,
+   "sha256": "0b2797018bd9d75cc36580621c1d4f34b86b9974efb530a69a69e47fe81a42c6"
+  },
+  "effects/vertex.hlsl": {
+   "bytes": 116,
+   "sha256": "49b21733f04efd251e68b85efeb0b6d6f20f623018fd6e08050de8d639e1820e"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 836451,
+   "sha256": "0eb5d6217891958454aa003bf4a0f669f7f56dd0f18fcc9f4190730d360c2d77"
+  },
+  "viewmodel/l1-gaia-karambit-melee.pack": {
+   "bytes": 16812221,
+   "sha256": "c169837c65c0b4dd78caf8aefe597f0710d942be9c362a96f24c21f2a403f997"
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "name": "Blue",
+ "swatch": "#52b3c8",
+ "files": {
+  "audio/attack1.wav": {
+   "bytes": 336044,
+   "sha256": "d20e17d8d95fdc2ae68f78a3afa3af007e18ef9117f9dd1af81dd17a906a0123"
+  },
+  "audio/attack2.wav": {
+   "bytes": 307244,
+   "sha256": "f12886317f293a6c1fc963e366b9e8d8a716888fb95b61e1b74403e0cc21d875"
+  },
+  "audio/attack3.wav": {
+   "bytes": 307244,
+   "sha256": "0f017000e6ad4753c5e784485e4e115b5dc4385ce51cc7d0350c4685e979a28c"
+  },
+  "audio/attack4.wav": {
+   "bytes": 336044,
+   "sha256": "d41f03ee7eb036102b3391903d8613dc75a30b65485d567207a519ec547b6a72"
+  },
+  "audio/attack5.wav": {
+   "bytes": 336044,
+   "sha256": "d20e17d8d95fdc2ae68f78a3afa3af007e18ef9117f9dd1af81dd17a906a0123"
+  },
+  "audio/attack6.wav": {
+   "bytes": 307244,
+   "sha256": "f12886317f293a6c1fc963e366b9e8d8a716888fb95b61e1b74403e0cc21d875"
+  },
+  "audio/attack7.wav": {
+   "bytes": 307244,
+   "sha256": "0f017000e6ad4753c5e784485e4e115b5dc4385ce51cc7d0350c4685e979a28c"
+  },
+  "audio/equip.wav": {
+   "bytes": 364844,
+   "sha256": "f54994cdce55d693aa042a94f832edabb6c9207353714737a17b309ec468dbde"
+  },
+  "audio/fire.wav": {
+   "bytes": 336044,
+   "sha256": "d20e17d8d95fdc2ae68f78a3afa3af007e18ef9117f9dd1af81dd17a906a0123"
+  },
+  "audio/heavy.wav": {
+   "bytes": 336044,
+   "sha256": "52aeb442d699c4f6a5499a53afc9574093c58cb1cec07e3c8b110eec9f0a3d93"
+  },
+  "audio/inspect.wav": {
+   "bytes": 672044,
+   "sha256": "7b8c0fabdc34d5a5091247cd2dfe2c112040d3dbdfb49e26ea1cb4107a4c4cf0"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 4307,
+   "sha256": "fd669a9beee98b84ac18461605e6b856cb9d48c8b18623d53eb85bb6c0b6fdc3"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 817432,
+   "sha256": "e9985bcab920eb4d046faf4415ba1f0a72c91ce228ae58725b87217c8261e9e3"
+  },
+  "viewmodel/override.pack": {
+   "bytes": 12034866,
+   "sha256": "906be4d437976992a052cfbc7d0fd80a9d8369ac99224e688bb5b2ee2277f251"
+  }
+ }
+}
