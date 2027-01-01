@@ -1,0 +1,83 @@
+{
+ "id": "l4-champions-2024-phantom",
+ "version": 1,
+ "weapon": "phantom",
+ "name": "Champions 2024 Phantom",
+ "swatch": "#c9ccd4",
+ "level": 4,
+ "modelLevel": 4,
+ "files": {
+  "audio/equip.wav": {
+   "bytes": 316748,
+   "sha256": "2d4ebeb265fb2b4a16cf0dd6e2685f8b3257416b49d27220a5305f4c8d05b4a4"
+  },
+  "audio/inspect.wav": {
+   "bytes": 1084940,
+   "sha256": "2a5335ec069bd64260aa6deb5d5ee74959564e5df6aac0f6a8b94b23c48887ef"
+  },
+  "audio/reload.wav": {
+   "bytes": 630722,
+   "sha256": "119adc5aa07297d49b52d3a2c9533c81bddcee5955f58ef426492d02c9e084c4"
+  },
+  "effects/controller.json": {
+   "bytes": 282,
+   "sha256": "cc93253064bff92c3682b369a59e1b89c555f391ff0e0c993ed0546c43f0d892"
+  },
+  "effects/flash.hlsl": {
+   "bytes": 12807,
+   "sha256": "788b7c5b56701e84ebe1f938f1a1134c57c03e7cbacf41b1d6f5532157710fdd"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 34668,
+   "sha256": "f8ad03868e28273f1e4eca30082cb104b239ec1978d1a75b04a90c8db728c2f8"
+  },
+  "effects/vertex.hlsl": {
+   "bytes": 8394,
+   "sha256": "c6806ed45e7b769e09dcef1519671c6043fdb3bf53a53596aefb3bb248ce3b34"
+  },
+  "sight/color.png": {
+   "bytes": 148532,
+   "sha256": "1a9d4a1f077695ee0b1051d91e0ef84cbcde02fb79790881cbcf61f2b0a0e911"
+  },
+  "sight/normal.png": {
+   "bytes": 110254,
+   "sha256": "7fe2d2c8add7d5b2587c429b59134950df54f7a9e74f0a19b4ca06a19258a22e"
+  },
+  "sight/orm.png": {
+   "bytes": 114306,
+   "sha256": "7452045bb4b2326b2a3f0c0829c4bc662af4ac65871e5c70a4629fd513bb0d6e"
+  },
+  "sight/overlay.json": {
+   "bytes": 29,
+   "sha256": "ccbe88d636551322a3e914f72e09d6217a11fc7f0ba6487b2d09efe5b00d2f33"
+  },
+  "sight/overlay.png": {
+   "bytes": 181224,
+   "sha256": "9a0851c6e4c9ebf6c59b44f740c9740c012764cfdbcea312811dde8863cd44c2"
+  },
+  "sight/sight.bin": {
+   "bytes": 137566,
+   "sha256": "c4c97e31f343bda5afbab56ef786817c98bff99e91b4ecc084e0db92d5df6133"
+  },
+  "sight/sight.json": {
+   "bytes": 6354,
+   "sha256": "d6b5636be877d353a5e3b8307a20da238773bcfbe2caf08478d5bf8d643441f2"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 350246,
+   "sha256": "c4255d312e8bd45177a74a64d021e08415d0a80f45c9b5d642047e16dcbff481"
+  },
+  "viewmodel/flash-color.png": {
+   "bytes": 484393,
+   "sha256": "7f031a8b83fd94a461a1a4c6cf9003b6da2a1beb253e51f329b20cabe0a67c28"
+  },
+  "viewmodel/flash-mask.png": {
+   "bytes": 411729,
+   "sha256": "7b80cd21034b0372487fba7006847d427f4535bf4d20e05872c18aa90204763f"
+  },
+  "viewmodel/l4-champions-2024-phantom.pack": {
+   "bytes": 16498405,
+   "sha256": "6c0c5b454ef5152bd669858e61e9a401cdf62c02f341cca0fb342dc37d68abe0"
+  }
+ }
+}

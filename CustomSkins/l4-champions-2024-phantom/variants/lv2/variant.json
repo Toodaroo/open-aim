@@ -1,0 +1,79 @@
+{
+ "version": 1,
+ "name": "Level II",
+ "swatch": "#8d6fd8",
+ "files": {
+  "audio/Tail1.wav": {
+   "bytes": 619244,
+   "sha256": "e0748b00e68f749969dcc5d3c07bd8fb339f4dedcd80ff63486a86a934f4bbdb"
+  },
+  "audio/Tail2.wav": {
+   "bytes": 619244,
+   "sha256": "fc0ff46b69b33304b64437aa70584951c86a14a2f1843139447a79acaa9ccab8"
+  },
+  "audio/Tail3.wav": {
+   "bytes": 619244,
+   "sha256": "8515af3d7d75c192ab025c9d522525d96dcc4fd928968463dc043b0630dc896e"
+  },
+  "audio/Tail4.wav": {
+   "bytes": 619244,
+   "sha256": "302a1e2ef990195f5c1d07e72812a5071a5acf2d3e8d3de129c3e99b97242a9d"
+  },
+  "audio/Tail5.wav": {
+   "bytes": 619244,
+   "sha256": "527de09ea8f3c5f5769a19eab9cd052912f5bceca547000a544d41f52002979e"
+  },
+  "audio/Trn1.wav": {
+   "bytes": 190124,
+   "sha256": "6bc4855f182abe61e9952c1d45f3e6f9c478c26595c69a7dbde72e1fc2f16646"
+  },
+  "audio/Trn2.wav": {
+   "bytes": 190124,
+   "sha256": "9629f797cd47e2679a2246d1d546967f0c69f92eea85b5c437921a4e2746fc36"
+  },
+  "audio/Trn3.wav": {
+   "bytes": 190124,
+   "sha256": "c696c701c7c3eb7fe3bd7036fa27e65fe29f7056313127388d248341f4d3ad1c"
+  },
+  "audio/Trn4.wav": {
+   "bytes": 190124,
+   "sha256": "0abbccc0c3eb175685034a1e27303c3a46df90df9bd796318451f1cdb307b6eb"
+  },
+  "audio/Trn5.wav": {
+   "bytes": 190124,
+   "sha256": "71a9feabb607022e931352093034e774155dcb2f434e31524426eb2d41817793"
+  },
+  "audio/inspect.wav": {
+   "bytes": 3242474,
+   "sha256": "dbe72c1d62194af237a9251d38bb0b577a635e1eeaad8a4fe7a9fa07012ae112"
+  },
+  "audio/intro.wav": {
+   "bytes": 19244,
+   "sha256": "3ac1bdf363578593c029ce12bf607ba277901c9c959ad7fed11b05d0edaadb06"
+  },
+  "audio/profile.json": {
+   "bytes": 162,
+   "sha256": "3ebea54760c3f3ddd7c09bc4f6d51eeec177b843a36d95a9d032693458267615"
+  },
+  "effects/flash.hlsl": {
+   "bytes": 12807,
+   "sha256": "4b261317f3195fefdcb142bf75b0dfa8599a83672a0dd8fa0cfafc24b481d8a7"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 34668,
+   "sha256": "b652b0e4f1a57dd2f4aa1e52644f06f237f6bd84aa855b55403bc2393a381be8"
+  },
+  "effects/vertex.hlsl": {
+   "bytes": 8394,
+   "sha256": "c09a3020c3d74fc4af90ded761884119b06ac557658c5a6ab6e154650d629f87"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 350246,
+   "sha256": "c4255d312e8bd45177a74a64d021e08415d0a80f45c9b5d642047e16dcbff481"
+  },
+  "viewmodel/override.pack": {
+   "bytes": 1709103,
+   "sha256": "635b66f8ae6a0f62f2b3da97269d7669d60a94f7a97f87b3480d1af4f3803a6a"
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "name": "Level III",
+ "swatch": "#c05ac8",
+ "files": {
+  "audio/Tail1.wav": {
+   "bytes": 619244,
+   "sha256": "e0748b00e68f749969dcc5d3c07bd8fb339f4dedcd80ff63486a86a934f4bbdb"
+  },
+  "audio/Tail2.wav": {
+   "bytes": 619244,
+   "sha256": "fc0ff46b69b33304b64437aa70584951c86a14a2f1843139447a79acaa9ccab8"
+  },
+  "audio/Tail3.wav": {
+   "bytes": 619244,
+   "sha256": "8515af3d7d75c192ab025c9d522525d96dcc4fd928968463dc043b0630dc896e"
+  },
+  "audio/Tail4.wav": {
+   "bytes": 619244,
+   "sha256": "302a1e2ef990195f5c1d07e72812a5071a5acf2d3e8d3de129c3e99b97242a9d"
+  },
+  "audio/Tail5.wav": {
+   "bytes": 619244,
+   "sha256": "527de09ea8f3c5f5769a19eab9cd052912f5bceca547000a544d41f52002979e"
+  },
+  "audio/Trn1.wav": {
+   "bytes": 190124,
+   "sha256": "6bc4855f182abe61e9952c1d45f3e6f9c478c26595c69a7dbde72e1fc2f16646"
+  },
+  "audio/Trn2.wav": {
+   "bytes": 190124,
+   "sha256": "9629f797cd47e2679a2246d1d546967f0c69f92eea85b5c437921a4e2746fc36"
+  },
+  "audio/Trn3.wav": {
+   "bytes": 190124,
+   "sha256": "c696c701c7c3eb7fe3bd7036fa27e65fe29f7056313127388d248341f4d3ad1c"
+  },
+  "audio/Trn4.wav": {
+   "bytes": 190124,
+   "sha256": "0abbccc0c3eb175685034a1e27303c3a46df90df9bd796318451f1cdb307b6eb"
+  },
+  "audio/Trn5.wav": {
+   "bytes": 190124,
+   "sha256": "71a9feabb607022e931352093034e774155dcb2f434e31524426eb2d41817793"
+  },
+  "audio/inspect.wav": {
+   "bytes": 3242474,
+   "sha256": "dbe72c1d62194af237a9251d38bb0b577a635e1eeaad8a4fe7a9fa07012ae112"
+  },
+  "audio/intro.wav": {
+   "bytes": 19244,
+   "sha256": "3ac1bdf363578593c029ce12bf607ba277901c9c959ad7fed11b05d0edaadb06"
+  },
+  "audio/kill1.wav": {
+   "bytes": 880562,
+   "sha256": "5f0b2569c21a46f2724811f89ece30732893cbcc3c5d51222e1480376af8f5ae"
+  },
+  "audio/kill2.wav": {
+   "bytes": 880562,
+   "sha256": "84701bc1e45a5cfd8b8d08506ad1ab0e3f22f7737a77d2442e3c3d3a95641b83"
+  },
+  "audio/kill3.wav": {
+   "bytes": 880562,
+   "sha256": "2f6e05ecc935ce3e45bd0cc2d7e26af688a201697b30a381940d550f1a927b27"
+  },
+  "audio/kill4.wav": {
+   "bytes": 880562,
+   "sha256": "5a249667e19fb237c2435b0493ce0ecdd271afd8e8e232e61857e9c13b00d9b9"
+  },
+  "audio/kill5.wav": {
+   "bytes": 1771898,
+   "sha256": "2e762c54c96eea78fb301ee94d28d3df0d5e18c6fc47f553935f82622b2ee5e9"
+  },
+  "audio/profile.json": {
+   "bytes": 162,
+   "sha256": "3ebea54760c3f3ddd7c09bc4f6d51eeec177b843a36d95a9d032693458267615"
+  },
+  "effects/flash.hlsl": {
+   "bytes": 12807,
+   "sha256": "c277299d769d94f711c682c9fc8ebb18fefb61086ecf6bfee5bfe04e907ef8b8"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 34668,
+   "sha256": "1076b919af8107c4985037e0f0327002043c4098f1c80c546317ae13d63fd638"
+  },
+  "effects/vertex.hlsl": {
+   "bytes": 8394,
+   "sha256": "01fc13c3577e6ddcf546575d66e7c7fc405e5fedf4bd72cd15d029362c04202b"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 350246,
+   "sha256": "c4255d312e8bd45177a74a64d021e08415d0a80f45c9b5d642047e16dcbff481"
+  },
+  "viewmodel/override.pack": {
+   "bytes": 1707312,
+   "sha256": "e7adab8978b68ade67071668dda5aaeb1e9808b7a0e95fae27419785826d047e"
+  }
+ }
+}
