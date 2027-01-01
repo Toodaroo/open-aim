@@ -1,0 +1,71 @@
+{
+ "id": "l1-minima-karambit-melee",
+ "version": 1,
+ "weapon": "melee",
+ "name": "Minima Karambit",
+ "swatch": "#eef0a0",
+ "level": 1,
+ "modelLevel": 1,
+ "files": {
+  "audio/attack1.wav": {
+   "bytes": 83728,
+   "sha256": "f0092deaf2b5c7dcbc4823cc6820d6c12d20b2462473351264b0644ba57d3a30"
+  },
+  "audio/attack2.wav": {
+   "bytes": 77148,
+   "sha256": "8e0c6adcd841519cab10eca1641056eefc719dbcf34440739bfd0c699d3c4139"
+  },
+  "audio/attack3.wav": {
+   "bytes": 75672,
+   "sha256": "a2c5ac686f5525f5c793bbc8c0e03bd28a3d7828fba980a56b7a962bb32f7a64"
+  },
+  "audio/attack4.wav": {
+   "bytes": 83728,
+   "sha256": "f0092deaf2b5c7dcbc4823cc6820d6c12d20b2462473351264b0644ba57d3a30"
+  },
+  "audio/attack5.wav": {
+   "bytes": 83728,
+   "sha256": "f0092deaf2b5c7dcbc4823cc6820d6c12d20b2462473351264b0644ba57d3a30"
+  },
+  "audio/attack6.wav": {
+   "bytes": 77148,
+   "sha256": "8e0c6adcd841519cab10eca1641056eefc719dbcf34440739bfd0c699d3c4139"
+  },
+  "audio/attack7.wav": {
+   "bytes": 75672,
+   "sha256": "a2c5ac686f5525f5c793bbc8c0e03bd28a3d7828fba980a56b7a962bb32f7a64"
+  },
+  "audio/equip.wav": {
+   "bytes": 90824,
+   "sha256": "1293d3844c047d7eee3c34c07438ea4f5263e88f6e85770b1c87e19e742ea7fd"
+  },
+  "audio/fire.wav": {
+   "bytes": 83728,
+   "sha256": "f0092deaf2b5c7dcbc4823cc6820d6c12d20b2462473351264b0644ba57d3a30"
+  },
+  "audio/heavy.wav": {
+   "bytes": 187540,
+   "sha256": "b38723b72a6af2e4ee6d0609763627b9cb1337f8f2b4ee98b169444e8963023d"
+  },
+  "audio/inspect.wav": {
+   "bytes": 626284,
+   "sha256": "3142f551acb762ef302ee6692817c8ec1930992849e1473b0993e14fcaf8e96d"
+  },
+  "effects/controller.json": {
+   "bytes": 82,
+   "sha256": "45d5bee5216408f9bec5cf488ebe7709d7639796606fc4c6c1911286ff6a474c"
+  },
+  "effects/surface.hlsl": {
+   "bytes": 7502,
+   "sha256": "980e198aa7e33613add4311f2bb861cd14df4d3ac1b8e7d7268d90e873437dd3"
+  },
+  "ui/thumbnail.png": {
+   "bytes": 442732,
+   "sha256": "1045779cfdad0667283609a9842a5abc8d517c698c80ab21897c540433fc69ac"
+  },
+  "viewmodel/l1-minima-karambit-melee.pack": {
+   "bytes": 6356894,
+   "sha256": "1317e0c645e8a58ce251504c81a7c169618ea540df42f2fb59209d76c0f23909"
+  }
+ }
+}
